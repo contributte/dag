@@ -8,13 +8,13 @@ final class ExceptionGenerator implements IGenerator
 {
 
 	/**
-	 * @param Throwable $e
+	 * @param Throwable $input
 	 * @return mixed[]
 	 */
-	public function generate($e): array
+	public function generate(mixed $input): array
 	{
 		return [
-			'error' => $e->getMessage(),
+			'error' => $input->getMessage(),
 		];
 	}
 

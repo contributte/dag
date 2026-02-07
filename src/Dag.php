@@ -15,21 +15,24 @@ class Dag
 {
 
 	/** @var mixed[] */
-	private $config;
+	private array $config;
 
+	/**
+	 * @param mixed[] $config
+	 */
 	public function __construct(array $config)
 	{
 		$this->config = $config;
 	}
 
-	public function trace()
+	public function trace(): void
 	{
 		// Error tracking
 		Debugger::$strictMode = true;
 		Debugger::enable($this->config['debug'] ? Debugger::DEBUG : Debugger::DETECT, $this->config['logDir']);
 	}
 
-	public function serve()
+	public function serve(): void
 	{
 		$container = $this->createContainer();
 
@@ -51,6 +54,7 @@ class Dag
 		$class = $this->loadContainer();
 		$container = new $class();
 		$container->initialize();
+
 		return $container;
 	}
 
@@ -60,15 +64,14 @@ class Dag
 			$this->config['tempDir'] . '/container',
 			$this->config['debug']
 		);
-		$class = $loader->load(
-			function (Compiler $compiler) {
+
+		return $loader->load(
+			function (Compiler $compiler): void {
 				$compiler->addExtension('dag', new DagExtension());
 				$compiler->loadConfig($this->config['config']);
 			},
 			[$this->config, PHP_VERSION_ID - PHP_RELEASE_VERSION]
 		);
-
-		return $class;
 	}
 
 }

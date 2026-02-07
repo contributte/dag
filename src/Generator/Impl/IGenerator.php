@@ -9,9 +9,8 @@ interface IGenerator
 	public const EXCEPTION = '!';
 
 	/**
-	 * @param mixed $input
 	 * @return mixed[]
 	 */
-	public function generate($input): array;
+	public function generate(mixed $input): array;
 
 }

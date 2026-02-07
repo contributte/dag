@@ -7,7 +7,10 @@ use Contributte\Utils\Arrays as CArrays;
 class Arrays extends CArrays
 {
 
-	public static function toArray($data): array
+	/**
+	 * @return mixed[]
+	 */
+	public static function toArray(mixed $data): array
 	{
 		return json_decode(json_encode($data), true);
 	}

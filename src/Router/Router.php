@@ -9,27 +9,34 @@ class Router
 {
 
 	/** @var mixed[] */
-	private $endpoints = [];
+	private array $endpoints = [];
 
-	/** @var RouteList */
-	private $router;
+	private RouteList $router;
 
 	public function __construct()
 	{
 		$this->router = new RouteList();
 	}
 
+	/**
+	 * @param mixed[] $endpoint
+	 */
 	public function add(string $path, array $endpoint): void
 	{
 		$this->endpoints[$path] = $endpoint;
 		$this->router->addRoute($path, ['path' => $path]);
 	}
 
+	/**
+	 * @return mixed[]|null
+	 */
 	public function match(Request $request): ?array
 	{
 		$endpoint = $this->router->match($request);
 
-		if ($endpoint === null) return null;
+		if ($endpoint === null) {
+			return null;
+		}
 
 		return $this->endpoints[$endpoint['path']];
 	}

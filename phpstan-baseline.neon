@@ -1,0 +1,127 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Class Nette\\DI\\Statement does not have a constructor and must be instantiated without any parameters\.$#'
+			identifier: new.noConstructor
+			count: 3
+			path: src/DI/DagExtension.php
+
+		-
+			message: '''
+				#^Instantiation of deprecated class Nette\\DI\\Statement\:
+				use Nette\\DI\\Definitions\\Statement$#
+			'''
+			identifier: new.deprecatedClass
+			count: 3
+			path: src/DI/DagExtension.php
+
+		-
+			message: '#^Parameter \#1 \$factory of method Nette\\DI\\Definitions\\ServiceDefinition\:\:setFactory\(\) expects array\|Nette\\DI\\Definitions\\Definition\|Nette\\DI\\Definitions\\Reference\|Nette\\DI\\Definitions\\Statement\|string, Nette\\DI\\Statement given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/DI/DagExtension.php
+
+		-
+			message: '#^Binary operation "\." between mixed and ''/container'' results in an error\.$#'
+			identifier: binaryOp.invalid
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '#^Call to an undefined method object\:\:initialize\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '''
+				#^Fetching deprecated class constant DETECT of class Tracy\\Debugger\:
+				use Debugger\:\:Detect$#
+			'''
+			identifier: classConstant.deprecated
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '#^Method Dag\\Dag\:\:createContainer\(\) should return Nette\\DI\\Container but returns object\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '#^Only booleans are allowed in a ternary operator condition, mixed given\.$#'
+			identifier: ternary.condNotBoolean
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '#^Parameter \#1 \$file of method Nette\\DI\\Compiler\:\:loadConfig\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '#^Parameter \#2 \$autoRebuild of class Nette\\DI\\ContainerLoader constructor expects bool, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Dag.php
+
+		-
+			message: '#^Method Dag\\Generator\\Impl\\AliceGenerator\:\:generate\(\) has parameter \$input with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: src/Generator/Impl/AliceGenerator.php
+
+		-
+			message: '#^Parameter \#1 \$input \(Throwable\) of method Dag\\Generator\\Impl\\ExceptionGenerator\:\:generate\(\) should be contravariant with parameter \$input \(mixed\) of method Dag\\Generator\\Impl\\IGenerator\:\:generate\(\)$#'
+			identifier: method.childParameterType
+			count: 1
+			path: src/Generator/Impl/ExceptionGenerator.php
+
+		-
+			message: '#^Method Dag\\Generator\\Impl\\FallbackGenerator\:\:generate\(\) has parameter \$input with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: src/Generator/Impl/FallbackGenerator.php
+
+		-
+			message: '#^Only booleans are allowed in a negated boolean, string\|null given\.$#'
+			identifier: booleanNot.exprNotBoolean
+			count: 1
+			path: src/Grub.php
+
+		-
+			message: '#^Unsafe usage of new static\(\)\.$#'
+			identifier: new.static
+			count: 1
+			path: src/Grub.php
+
+		-
+			message: '#^Parameter \#1 \$name of method Dag\\Generator\\Generator\:\:generate\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Handler/Executor.php
+
+		-
+			message: '#^Parameter \#2 \$value of method Nette\\Http\\Response\:\:setHeader\(\) expects string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Http/DagResponse.php
+
+		-
+			message: '#^Method Dag\\Router\\Router\:\:match\(\) should return array\<mixed\>\|null but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Router/Router.php
+
+		-
+			message: '#^Method Dag\\Utils\\Arrays\:\:toArray\(\) should return array\<mixed\> but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Utils/Arrays.php
+
+		-
+			message: '#^Parameter \#1 \$json of function json_decode expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Utils/Arrays.php

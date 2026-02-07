@@ -8,8 +8,7 @@ use stdClass;
 final class AliceGenerator implements IGenerator
 {
 
-	/** @var NativeLoader */
-	private $loader;
+	private NativeLoader $loader;
 
 	public function __construct(NativeLoader $loader)
 	{

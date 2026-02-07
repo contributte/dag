@@ -12,11 +12,9 @@ use Throwable;
 class Executor
 {
 
-	/** @var Router */
-	private $router;
+	private Router $router;
 
-	/** @var Generator */
-	private $generator;
+	private Generator $generator;
 
 	public function __construct(Router $router, Generator $generator)
 	{

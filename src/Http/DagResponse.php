@@ -9,19 +9,16 @@ use Nette\Utils\Json;
 final class DagResponse
 {
 
-	/** @var mixed */
-	private $payload;
+	private mixed $payload;
 
 	/** @var mixed[] */
-	private $headers = [];
+	private array $headers = [];
 
-	/** @var int */
-	private $statusCode = 200;
+	private int $statusCode = 200;
 
-	/** @var string */
-	private $contentType = 'application/json';
+	private string $contentType = 'application/json';
 
-	public function __construct($payload)
+	public function __construct(mixed $payload)
 	{
 		$this->payload = $payload;
 	}

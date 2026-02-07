@@ -8,7 +8,7 @@ final class Generator
 {
 
 	/** @var IGenerator[] */
-	private $generators = [];
+	private array $generators = [];
 
 	public function add(string $name, IGenerator $generator): void
 	{
@@ -18,7 +18,7 @@ final class Generator
 	/**
 	 * @return mixed[]
 	 */
-	public function generate(string $name, $content): array
+	public function generate(string $name, mixed $content): array
 	{
 		return $this->generators[$name]->generate($content);
 	}

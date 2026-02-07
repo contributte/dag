@@ -7,7 +7,7 @@ class Zeit
 
 	public static function now(): bool
 	{
-		return !empty($_ENV['NOW_REGION'] ?? false);
+		return (bool) getenv('NOW_REGION');
 	}
 
 }

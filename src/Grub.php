@@ -20,6 +20,9 @@ class Grub
 		$dag->serve();
 	}
 
+	/**
+	 * @return mixed[]
+	 */
 	protected function getParameters(): array
 	{
 		$trace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS);
@@ -37,4 +40,5 @@ class Grub
 			'debug' => getenv('DEBUG') === '1',
 		];
 	}
+
 }

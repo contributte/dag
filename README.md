@@ -1,14 +1,21 @@
-<h1 align=center>DAG</h1>
+![](https://heatbadger.now.sh/github/readme/contributte/dag/)
 
 <p align=center>
-   🏃‍♂️ Dag is an opinionated expression data generator written in PHP to fake your API.
+  <a href="https://github.com/contributte/dag/actions"><img src="https://badgen.net/github/checks/contributte/dag/master?cache=300"></a>
+  <a href="https://packagist.org/packages/lab/dag"><img src="https://badgen.net/packagist/dm/lab/dag"></a>
+  <a href="https://packagist.org/packages/lab/dag"><img src="https://badgen.net/packagist/v/lab/dag"></a>
+</p>
+<p align=center>
+  <a href="https://packagist.org/packages/lab/dag"><img src="https://badgen.net/packagist/php/lab/dag"></a>
+  <a href="https://github.com/contributte/dag"><img src="https://badgen.net/github/license/contributte/dag"></a>
+  <a href="https://bit.ly/ctteg"><img src="https://badgen.net/badge/support/gitter/cyan"></a>
+  <a href="https://bit.ly/cttfo"><img src="https://badgen.net/badge/support/forum/yellow"></a>
+  <a href="https://contributte.org/partners.html"><img src="https://badgen.net/badge/sponsor/donations/F96854"></a>
 </p>
 
 <p align=center>
-🕹 <a href="https://f3l1x.io">f3l1x.io</a> | 💻 <a href="https://github.com/f3l1x">f3l1x</a> | 🐦 <a href="https://twitter.com/xf3l1x">@xf3l1x</a>
+Website 🚀 <a href="https://contributte.org">contributte.org</a> | Contact 👨🏻‍💻 <a href="https://f3l1x.io">f3l1x.io</a> | Twitter 🐦 <a href="https://twitter.com/contributte">@contributte</a>
 </p>
-
------
 
 Dag helps you expose fake API endpoints backed by generated data for prototypes, demos, and UI development.
 
@@ -21,7 +28,7 @@ It is based on [Faker](https://github.com/fzaninotto/Faker) and [Alice](https://
 | dev    | master | `^0.1`  | `>=8.2` |
 | stable | master | `^0.1`  | `>=8.2` |
 
-## Usage
+## Installation
 
 To install latest version of `lab/dag` use [Composer](https://getcomposer.org).
 
@@ -31,7 +38,7 @@ composer require lab/dag
 
 Take a look at [realtime demo](https://daggy.vercel.app) and [education sources](https://github.com/trainit/2019-11-vue-ts-php-zeit).
 
-## Get Started
+## Usage
 
 1. Create new project structure.
 
@@ -103,7 +110,9 @@ Take a look at [realtime demo](https://daggy.vercel.app) and [education sources]
 
 ## Development
 
-See [how to contribute](https://contributte.org/contributing.html) to this package. This package is currently maintained by these authors.
+See [how to contribute](https://contributte.org/contributing.html) to this package.
+
+This package is currently maintained by these authors.
 
 <a href="https://github.com/f3l1x">
     <img width="80" height="80" src="https://avatars2.githubusercontent.com/u/538058?v=3&s=80">
@@ -111,4 +120,5 @@ See [how to contribute](https://contributte.org/contributing.html) to this packa
 
 -----
 
-Consider to [support](https://github.com/sponsors/f3l1x) **f3l1x**. Also thank you for using this package.
+Consider to [support](https://contributte.org/partners.html) **contributte** development team.
+Also thank you for using this package.

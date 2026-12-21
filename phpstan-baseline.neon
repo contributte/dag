@@ -16,7 +16,7 @@ parameters:
 			path: src/DI/DagExtension.php
 
 		-
-			message: '#^Parameter \#1 \$factory of method Nette\\DI\\Definitions\\ServiceDefinition\:\:setFactory\(\) expects array\|Nette\\DI\\Definitions\\Definition\|Nette\\DI\\Definitions\\Reference\|Nette\\DI\\Definitions\\Statement\|string, Nette\\DI\\Statement given\.$#'
+			message: '#^Parameter \#1 \$factory of method Nette\\DI\\Definitions\\ServiceDefinition\:\:setFactory\(\) expects array\{Nette\\DI\\Definition\|Nette\\DI\\Definitions\\Reference\|Nette\\DI\\Definitions\\Statement\|string, string\}\|Nette\\DI\\Definition\|Nette\\DI\\Definitions\\Reference\|Nette\\DI\\Definitions\\Statement\|string, Nette\\DI\\Statement given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/DI/DagExtension.php
@@ -67,6 +67,12 @@ parameters:
 			path: src/Dag.php
 
 		-
+			message: '#^Parameter \#2 \$logDirectory of static method Tracy\\Debugger\:\:enable\(\) expects string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Dag.php
+
+		-
 			message: '#^Method Dag\\Generator\\Impl\\AliceGenerator\:\:generate\(\) has parameter \$input with no type specified\.$#'
 			identifier: missingType.parameter
 			count: 1
@@ -111,6 +117,12 @@ parameters:
 		-
 			message: '#^Method Dag\\Router\\Router\:\:match\(\) should return array\<mixed\>\|null but returns mixed\.$#'
 			identifier: return.type
+			count: 1
+			path: src/Router/Router.php
+
+		-
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
 			count: 1
 			path: src/Router/Router.php
 
